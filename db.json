@@ -1,0 +1,691 @@
+{
+  "all-resumes": [
+    {
+      "id": "cef7",
+      "professionalData": {
+        "name": "Joseph",
+        "jobtitle": "Joseph",
+        "location": "Joseph",
+        "email": "Joseph",
+        "phone": "Joseph",
+        "github": "Joseph",
+        "linkedin": "Joseph",
+        "portfolio": "Joseph"
+      },
+      "educationData": {
+        "course": "Joseph",
+        "college": "Joseph",
+        "university": "Joseph",
+        "year": "Joseph"
+      },
+      "experience": {
+        "jobrole": "Joseph",
+        "company": "Joseph",
+        "joblocation": "Joseph",
+        "duration": "Joseph"
+      },
+      "skill": [
+        "JAVASCRIP"
+      ],
+      "summary": "Joseph"
+    },
+    {
+      "id": "71e4",
+      "professionalData": {
+        "name": "Joseph",
+        "jobtitle": "Joseph",
+        "location": "Joseph",
+        "email": "Joseph",
+        "phone": "Joseph",
+        "github": "Joseph",
+        "linkedin": "Joseph",
+        "portfolio": "Joseph"
+      },
+      "educationData": {
+        "course": "Joseph",
+        "college": "Joseph",
+        "university": "Joseph",
+        "year": "Joseph"
+      },
+      "experience": {
+        "jobrole": "Joseph",
+        "company": "Joseph",
+        "joblocation": "Joseph",
+        "duration": "Joseph"
+      },
+      "skill": [
+        "JAVASCRIP"
+      ],
+      "summary": "Joseph"
+    },
+    {
+      "id": "6751",
+      "professionalData": {
+        "name": "JEFRY",
+        "jobtitle": "JEFRY",
+        "location": "JEFRY",
+        "email": "JEFRY",
+        "phone": "JEFRY",
+        "github": "JEFRY",
+        "linkedin": "JEFRY",
+        "portfolio": "JEFRY"
+      },
+      "educationData": {
+        "course": "JEFRY",
+        "college": "JEFRY",
+        "university": "JEFRY",
+        "year": "JEFRY"
+      },
+      "experience": {
+        "jobrole": "JEFRY",
+        "company": "JEFRY",
+        "joblocation": "JEFRY",
+        "duration": "JEFRY"
+      },
+      "skill": [
+        "CSS",
+        "JAVASCRIPT"
+      ],
+      "summary": "JEFRY"
+    },
+    {
+      "id": "9645",
+      "professionalData": {
+        "name": "joseph",
+        "jobtitle": "develpoer",
+        "location": "avoly",
+        "email": "josephshaju466@gmail.com",
+        "phone": "153247",
+        "github": "jose",
+        "linkedin": "jose",
+        "portfolio": "jose"
+      },
+      "educationData": {
+        "course": "btech",
+        "college": "vjcet",
+        "university": "ktu",
+        "year": "2025"
+      },
+      "experience": {
+        "jobrole": "job",
+        "company": "luminar",
+        "joblocation": "kakkanad",
+        "duration": "2 hr"
+      },
+      "skill": [
+        "JAVASCRIPT",
+        "MONGODB",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "qwertyuiopplkjhgfdsazxcvbnmmmmnbvcxzasdfghjklpoiuytrewqwsdfbnmkutrfvb"
+    },
+    {
+      "id": "5634",
+      "professionalData": {
+        "name": "messi",
+        "jobtitle": "messi",
+        "location": "messi",
+        "email": "messi",
+        "phone": "messi",
+        "github": "messi",
+        "linkedin": "messi",
+        "portfolio": "messi"
+      },
+      "educationData": {
+        "course": "messi",
+        "college": "messi",
+        "university": "messi",
+        "year": "messi"
+      },
+      "experience": {
+        "jobrole": "messi",
+        "company": "messi",
+        "joblocation": "messi",
+        "duration": "messi"
+      },
+      "skill": [
+        "TAILWIND",
+        "FIGMA"
+      ],
+      "summary": "messi"
+    },
+    {
+      "id": "6a7a",
+      "professionalData": {
+        "name": "jamalu",
+        "jobtitle": "jamalu",
+        "location": "jamalu",
+        "email": "jamalu",
+        "phone": "jamalu",
+        "github": "jamalu",
+        "linkedin": "jamalu",
+        "portfolio": "jamalu"
+      },
+      "educationData": {
+        "course": "jamalu",
+        "college": "jamalu",
+        "university": "jamalu",
+        "year": "jamalu"
+      },
+      "experience": {
+        "jobrole": "jamalu",
+        "company": "jamalu",
+        "joblocation": "jamalu",
+        "duration": "jamalu"
+      },
+      "skill": [
+        "jamalu"
+      ],
+      "summary": "jamalu"
+    },
+    {
+      "id": "0824",
+      "professionalData": {
+        "name": "j",
+        "jobtitle": "j",
+        "location": "j",
+        "email": "j",
+        "phone": "j",
+        "github": "j",
+        "linkedin": "j",
+        "portfolio": "j"
+      },
+      "educationData": {
+        "course": "j",
+        "college": "j",
+        "university": "j",
+        "year": "j"
+      },
+      "experience": {
+        "jobrole": "j",
+        "company": "j",
+        "joblocation": "j",
+        "duration": "j"
+      },
+      "skill": [
+        "JAVASCRIPT"
+      ],
+      "summary": "j"
+    },
+    {
+      "id": "d22f",
+      "professionalData": {
+        "name": "s",
+        "jobtitle": "s",
+        "location": "s",
+        "email": "s",
+        "phone": "s",
+        "github": "s",
+        "linkedin": "s",
+        "portfolio": "s"
+      },
+      "educationData": {
+        "course": "s",
+        "college": "s",
+        "university": "s",
+        "year": "s"
+      },
+      "experience": {
+        "jobrole": "s",
+        "company": "s",
+        "joblocation": "s",
+        "duration": "s"
+      },
+      "skill": [
+        "BOOTSTRAP"
+      ],
+      "summary": "s"
+    },
+    {
+      "id": "cc03",
+      "professionalData": {
+        "name": "h",
+        "jobtitle": "h",
+        "location": "h",
+        "email": "h",
+        "phone": "h",
+        "github": "h",
+        "linkedin": "h",
+        "portfolio": "h"
+      },
+      "educationData": {
+        "course": "h",
+        "college": "h",
+        "university": "h",
+        "year": "h"
+      },
+      "experience": {
+        "jobrole": "h",
+        "company": "h",
+        "joblocation": "h",
+        "duration": "h"
+      },
+      "skill": [
+        "BOOTSTRAP"
+      ],
+      "summary": "h"
+    },
+    {
+      "id": "9466",
+      "professionalData": {
+        "name": "l",
+        "jobtitle": "l",
+        "location": "l",
+        "email": "l",
+        "phone": "l",
+        "github": "l",
+        "linkedin": "l",
+        "portfolio": "l"
+      },
+      "educationData": {
+        "course": "l",
+        "college": "l",
+        "university": "l",
+        "year": "l"
+      },
+      "experience": {
+        "jobrole": "l",
+        "company": "l",
+        "joblocation": "l",
+        "duration": "l"
+      },
+      "skill": [
+        "TAILWIND"
+      ],
+      "summary": "l"
+    },
+    {
+      "id": "0fd9",
+      "professionalData": {
+        "name": "y",
+        "jobtitle": "y",
+        "location": "y",
+        "email": "y",
+        "phone": "y",
+        "github": "y",
+        "linkedin": "y",
+        "portfolio": "y"
+      },
+      "educationData": {
+        "course": "y",
+        "college": "y",
+        "university": "y",
+        "year": "y"
+      },
+      "experience": {
+        "jobrole": "y",
+        "company": "y",
+        "joblocation": "y",
+        "duration": "y"
+      },
+      "skill": [
+        "REACT"
+      ],
+      "summary": "y"
+    },
+    {
+      "id": "cef4",
+      "professionalData": {
+        "name": "jo",
+        "jobtitle": "jo",
+        "location": "jo",
+        "email": "jo",
+        "phone": "jo",
+        "github": "jo",
+        "linkedin": "jo",
+        "portfolio": "jo"
+      },
+      "educationData": {
+        "course": "jo",
+        "college": "jo",
+        "university": "jo",
+        "year": "jo"
+      },
+      "experience": {
+        "jobrole": "jo",
+        "company": "jo",
+        "joblocation": "jo",
+        "duration": "jo"
+      },
+      "skill": [
+        "MONGODB"
+      ],
+      "summary": "jo"
+    },
+    {
+      "id": "073e",
+      "professionalData": {
+        "name": "q",
+        "jobtitle": "q",
+        "location": "q",
+        "email": "q",
+        "phone": "q",
+        "github": "q",
+        "linkedin": "q",
+        "portfolio": "q"
+      },
+      "educationData": {
+        "course": "q",
+        "college": "q",
+        "university": "q",
+        "year": "q"
+      },
+      "experience": {
+        "jobrole": "q",
+        "company": "q",
+        "joblocation": "q",
+        "duration": "q"
+      },
+      "skill": [
+        "BOOTSTRAP"
+      ],
+      "summary": "q"
+    },
+    {
+      "id": "b937",
+      "professionalData": {
+        "name": "u",
+        "jobtitle": "u",
+        "location": "u",
+        "email": "u",
+        "phone": "u",
+        "github": "u",
+        "linkedin": "uu",
+        "portfolio": "u"
+      },
+      "educationData": {
+        "course": "u",
+        "college": "u",
+        "university": "u",
+        "year": "u"
+      },
+      "experience": {
+        "jobrole": "u",
+        "company": "u",
+        "joblocation": "u",
+        "duration": "u"
+      },
+      "skill": [
+        "CSS"
+      ],
+      "summary": "u"
+    },
+    {
+      "id": "91b7",
+      "professionalData": {
+        "name": "jaca",
+        "jobtitle": "jaca",
+        "location": "jaca",
+        "email": "jaca",
+        "phone": "jaca",
+        "github": "jaca",
+        "linkedin": "jaca",
+        "portfolio": "jaca"
+      },
+      "educationData": {
+        "course": "jaca",
+        "college": "jaca",
+        "university": "jaca",
+        "year": "jaca"
+      },
+      "experience": {
+        "jobrole": "jaca",
+        "company": "jaca",
+        "joblocation": "jaca",
+        "duration": "jaca"
+      },
+      "skill": [
+        "BOOTSTRAP",
+        "TAILWIND",
+        "MONGODB"
+      ],
+      "summary": "jaca"
+    },
+    {
+      "id": "84b5",
+      "professionalData": {
+        "name": "jq",
+        "jobtitle": "jq",
+        "location": "jq",
+        "email": "jq",
+        "phone": "jq",
+        "github": "jq",
+        "linkedin": "jq",
+        "portfolio": "jq"
+      },
+      "educationData": {
+        "course": "jq",
+        "college": "jq",
+        "university": "jq",
+        "year": "jq"
+      },
+      "experience": {
+        "jobrole": "jq",
+        "company": "jq",
+        "joblocation": "jq",
+        "duration": "jq"
+      },
+      "skill": [
+        "BOOTSTRAP",
+        "ANGULAR"
+      ],
+      "summary": "jq"
+    },
+    {
+      "id": "a7c3",
+      "professionalData": {
+        "name": "leo",
+        "jobtitle": "leo",
+        "location": "leo",
+        "email": "leo",
+        "phone": "leo",
+        "github": "leo",
+        "linkedin": "v",
+        "portfolio": "leo"
+      },
+      "educationData": {
+        "course": "leo",
+        "college": "leo",
+        "university": "leo",
+        "year": "leo"
+      },
+      "experience": {
+        "jobrole": "leo",
+        "company": "leo",
+        "joblocation": "v",
+        "duration": "leo"
+      },
+      "skill": [
+        "REACT"
+      ],
+      "summary": "leo"
+    },
+    {
+      "id": "0449",
+      "professionalData": {
+        "name": "jacon",
+        "jobtitle": "jacon",
+        "location": "jacon",
+        "email": "jacon",
+        "phone": "jacon",
+        "github": "jacon",
+        "linkedin": "v",
+        "portfolio": "v"
+      },
+      "educationData": {
+        "course": "jacon",
+        "college": "jacon",
+        "university": "vv",
+        "year": "jacon"
+      },
+      "experience": {
+        "jobrole": "v",
+        "company": "v",
+        "joblocation": "jacon",
+        "duration": "jacon"
+      },
+      "skill": [
+        "MONGODB",
+        "ANGULAR",
+        "JAVASCRIPT"
+      ],
+      "summary": "jacon"
+    },
+    {
+      "id": "c71a",
+      "professionalData": {
+        "name": "joseph shaju",
+        "jobtitle": "engineeringggg",
+        "location": "muvattupuzha",
+        "email": "josephshaju466@gmail.com",
+        "phone": "8129025323",
+        "github": "ahaamlajkadad",
+        "linkedin": "aajdjkadhsjkafawf",
+        "portfolio": "lkahdqilwjilwqfjiqwf"
+      },
+      "educationData": {
+        "course": "btech",
+        "college": "vjcet,vazhakulam",
+        "university": "ktu",
+        "year": "2025"
+      },
+      "experience": {
+        "jobrole": "job and internship",
+        "company": "luminar",
+        "joblocation": "muvattupuzha",
+        "duration": "2"
+      },
+      "skill": [
+        "BOOTSTRAP",
+        "HTML",
+        "CSS",
+        "TAILWIND",
+        "MONGODB",
+        "ANGULAR",
+        "REACT"
+      ],
+      "summary": "qwertyuiopljgfdszxcvbnmmcxadfjpiutrwqdfbnmkiugfc"
+    },
+    {
+      "id": "b243",
+      "professionalData": {
+        "name": "zxcvyytfghfygfgf",
+        "jobtitle": "zxcv",
+        "location": "zxcv",
+        "email": "zxcv",
+        "phone": "zxcv",
+        "github": "zxcv",
+        "linkedin": "zxcv",
+        "portfolio": "zxcv"
+      },
+      "educationData": {
+        "course": "zxcv",
+        "college": "zxcv",
+        "university": "zxcv",
+        "year": "zxcv"
+      },
+      "experience": {
+        "jobrole": "zxcv",
+        "company": "zxcv",
+        "joblocation": "zxcv",
+        "duration": "zxcv"
+      },
+      "skill": [
+        "HTML"
+      ],
+      "summary": "zxcv"
+    },
+    {
+      "id": "b440",
+      "professionalData": {
+        "name": "zxcvyytfghfygfgf",
+        "jobtitle": "zxcvyytfghfygfgf",
+        "location": "zxcvyytfghfygfgf",
+        "email": "zxcvyytfghfygfgf",
+        "phone": "zxcvyytfghfygfgf",
+        "github": "zxcvyytfghfygfgf",
+        "linkedin": "zxcvyytfghfygfgf",
+        "portfolio": "zxcvyytfghfygfgf"
+      },
+      "educationData": {
+        "course": "zxcvyytfghfygfgf",
+        "college": "zxcvyytfghfygfgf",
+        "university": "zxcvyytfghfygfgf",
+        "year": "zxcvyytfghfygfgf"
+      },
+      "experience": {
+        "jobrole": "zxcvyytfghfygfgf",
+        "company": "zxcvyytfghfygfgf",
+        "joblocation": "zxcvyytfghfygfgf",
+        "duration": "zxcvyytfghfygfgf"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT"
+      ],
+      "summary": "zxcvyytfghfygfgf"
+    },
+    {
+      "id": "eb77",
+      "professionalData": {
+        "name": "zxcvyytfghfygfgf",
+        "jobtitle": "zxcvyytfghfygfgf",
+        "location": "zxcvyytfghfygfgf",
+        "email": "zxcvyytfghfygfgf",
+        "phone": "zxcvyytfghfygfgf",
+        "github": "zxcvyytfghfygfgf",
+        "linkedin": "zxcvyytfghfygfgf",
+        "portfolio": "zxcvyytfghfygfgf"
+      },
+      "educationData": {
+        "course": "zxcvyytfghfygfgf",
+        "college": "zxcvyytfghfygfgf",
+        "university": "zxcvyytfghfygfgf",
+        "year": "zxcvyytfghfygfgf"
+      },
+      "experience": {
+        "jobrole": "zxcvyytfghfygfgf",
+        "company": "zxcvyytfghfygfgf",
+        "joblocation": "zxcvyytfghfygfgf",
+        "duration": "zxcvyytfghfygfgf"
+      },
+      "skill": [
+        "HTML",
+        "JAVASCRIP",
+        "MONGODB"
+      ],
+      "summary": "zxcvyytfghfygfgfqfgcgggggggggggggggggggvcxzawetg"
+    },
+    {
+      "id": "c331",
+      "professionalData": {
+        "name": "c,mds c",
+        "jobtitle": "dcsvc",
+        "location": "dsc",
+        "email": "gfdfdg",
+        "phone": "gfg",
+        "github": "gffg",
+        "linkedin": "gff",
+        "portfolio": "tgrt"
+      },
+      "educationData": {
+        "course": "grbr",
+        "college": "bgdrt",
+        "university": "rgbrt",
+        "year": "br"
+      },
+      "experience": {
+        "jobrole": "rtrgts",
+        "company": "rtgv",
+        "joblocation": "rstg",
+        "duration": "srtg"
+      },
+      "skill": [
+        "REACT"
+      ],
+      "summary": "gdrgr"
+    }
+  ]
+}
